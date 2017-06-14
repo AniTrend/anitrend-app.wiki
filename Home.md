@@ -1,1 +1,1 @@
-Welcome to the AniTrend wiki!
+# Welcome to the AniTrend wiki!
